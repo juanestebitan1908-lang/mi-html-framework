@@ -1,0 +1,100 @@
+body {
+  background-image: url("Fondo.jpg.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #1c1c1c; /* negro mate */
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;   /* más grande */
+  font-weight: 700;
+}
+
+.nav-link {
+  color: rgb(255, 255, 255) !important;
+  font-size: 1.2rem;   /* más grande */
+  font-weight: 600;
+}
+
+/* SECCIONES */
+section {
+  padding: 6rem 1rem;
+}
+
+/* CAJA DE CADA SECCIÓN */
+.section-box {
+  background-color: rgba(28, 28, 28, 0.9);
+  padding: 3.5rem;   /* un poco más grande */
+  border-radius: 15px;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+/* Animación hover SOLO en la sección */
+.section-box:hover {
+  transform: scale(1.03);
+}
+
+/* TITULOS */
+h1, h2 {
+  color: white;
+  font-weight: 700;
+}
+
+/* TARJETAS */
+.custom-card {
+  background-color: rgba(20, 20, 20, 0.9);
+  padding: 2.5rem;
+  border-radius: 20px;
+  color: white;
+  margin: 1rem 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: scale(1.05);
+}
+
+/* FOTO PERFIL */
+.foto-perfil {
+  max-width: 100%;
+  border-radius: 15px;
+}
+
+/* TEXTO OCULTO */
+.info-text {
+  display: none;
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+/* TEXTO GRANDE EN "ESTE SOY YO" */
+#yo p {
+  font-size: 1.6rem;
+  line-height: 2;
+}
+
+/* TEXTO MUY GRANDE EN "PERFIL PROFESIONAL" */
+#perfil p {
+  font-size: 1.8rem;
+  line-height: 2;
+}
+
+/* FOOTER */
+footer {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
